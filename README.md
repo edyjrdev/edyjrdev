@@ -13,7 +13,7 @@
 ---
 
 <a name="en-version"></a>
-## English <img src="assets/flags/us.svg" alt="US flag" width="20"/>
+## <img src="assets/flags/us.svg" alt="US flag" width="20"/> English 
 
 ### 🛡️ Data Protection Analyst | 🛠️ Junior Data Engineer
 **"Bridging the gap between Data Resilience and Scalable Engineering"**
@@ -34,7 +34,7 @@ I am a **Data Protection Analyst** dedicated to modernizing infrastructure. In m
 - 📸 **Photography:** Capturing the world, one frame at a time.
   > *Interesting parallel: In both photography and data engineering, the goal is the same — preserving what truly matters.*
 
-Connect with me on LinkedIn:  
+Connect with me on:
 <a href="https://www.linkedin.com/in/edyrodriguesjr/" target="_blank" rel="noopener noreferrer">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="20" style="vertical-align:middle;margin-right:6px;"/>
 </a>
@@ -43,7 +43,7 @@ Connect with me on LinkedIn:
 ---
 
 <a name="pt-version"></a>
-## Português (Brasil) <img src="assets/flags/br.svg" alt="Brazil flag" width="20"/>
+## <img src="assets/flags/br.svg" alt="Brazil flag" width="20"/> Português (Brasil) 
 
 ### 🛡️ Analista de Proteção de Dados | 🛠️ Engenheiro de Dados Júnior
 **"Unindo a resiliência de dados à engenharia escalável"**
@@ -64,7 +64,7 @@ Sou um **Analista de Proteção de Dados** focado na modernização de infraestr
 - 📸 **Fotografia:** Capturando o mundo quadro a quadro.
   > *Paralelo interessante: tanto na fotografia quanto na engenharia de dados, o objetivo é o mesmo — preservar o que realmente importa.*
 
-Conecte-se comigo no LinkedIn:  
+Conecte-se comigo no:
 <a href="https://www.linkedin.com/in/edyrodriguesjr/" target="_blank" rel="noopener noreferrer">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="20" style="vertical-align:middle;margin-right:6px;"/>
 </a>
