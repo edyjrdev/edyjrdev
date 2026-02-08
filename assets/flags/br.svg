@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- BR flag simple SVG (sourced from flagcdn.com) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 504">
+  <rect width="720" height="504" fill="#009b3a"/>
+  <polygon points="360,84 660,252 360,420 60,252" fill="#ffdf00"/>
+  <circle cx="360" cy="252" r="90" fill="#002776"/>
+  <!-- simplified design -->
+</svg>
