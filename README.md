@@ -36,7 +36,7 @@ I am a **Data Protection Analyst** dedicated to modernizing infrastructure. In m
 
 Connect with me on LinkedIn:  
 <a href="https://www.linkedin.com/in/edyrodriguesjr/" target="_blank" rel="noopener noreferrer">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="20" style="vertical-align:middle;margin-right:6px;"/>LinkedIn
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="20" style="vertical-align:middle;margin-right:6px;"/>
 </a>
 
 
@@ -66,6 +66,6 @@ Sou um **Analista de Proteção de Dados** focado na modernização de infraestr
 
 Conecte-se comigo no LinkedIn:  
 <a href="https://www.linkedin.com/in/edyrodriguesjr/" target="_blank" rel="noopener noreferrer">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="20" style="vertical-align:middle;margin-right:6px;"/>LinkedIn
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="20" style="vertical-align:middle;margin-right:6px;"/>
 </a>
 
