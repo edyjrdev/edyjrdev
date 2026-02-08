@@ -1,13 +1,14 @@
 # 🧑‍💻 Hi there! I'm Edy Junior 
-
-<p align="right">
-  <a href="#en-version">English <img src="assets/flags/us.svg" alt="US flag" width="18"/></a> • 
-  <a href="#pt-version">Português (Brasil) <img src="assets/flags/br.svg" alt="Brazil flag" width="18"/></a>
-</p>
-
 ![Data Protection](https://img.shields.io/badge/Focus-Data%20Protection-blue?style=for-the-badge&logo=shield)
 ![Data Engineering](https://img.shields.io/badge/Learning-Data%20Engineering-orange?style=for-the-badge)
-
+### 🧰 Techs
+<p align="left">
+ <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" style="margin:6px;"/>
+ <img src="https://skillicons.dev/icons?i=python" alt="Python" width="48" style="margin:6px;"/>
+ <img src="https://skillicons.dev/icons?i=gcp" alt="GCP" width="48" style="margin:6px;"/>
+ <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="48" style="margin:6px;"/>
+ <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="48" style="margin:6px;"/>
+</p>
 
 ---
 
@@ -68,12 +69,3 @@ Conecte-se comigo no LinkedIn:
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="20" style="vertical-align:middle;margin-right:6px;"/>LinkedIn
 </a>
 
-### 🧰 Techs
-
-<p align="left">
- <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" style="margin:6px;"/>
- <img src="https://skillicons.dev/icons?i=python" alt="Python" width="48" style="margin:6px;"/>
- <img src="https://skillicons.dev/icons?i=gcp" alt="GCP" width="48" style="margin:6px;"/>
- <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="48" style="margin:6px;"/>
- <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="48" style="margin:6px;"/>
-</p>
